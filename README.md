@@ -17,7 +17,7 @@ Depois acesse <http://localhost:8000>.
 ## Estrutura
 
 - `index.html`: todo o conteúdo
-- `style.css`: visual e os temas Dia e Noite
+- `style.css`: visual e os temas Noite (padrão) e Dia, cada um com os seus animais
 - `en.js`: tradução para o inglês, texto por texto
 - `script.js`: idioma, temas, filtro de projetos, carrossel, trilha e relógio
 - `img/`: paisagem, bichos e avatar em pixel art, e telas dos projetos

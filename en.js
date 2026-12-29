@@ -13,13 +13,13 @@ window.EN = {
   Dia: "Day",
   Noite: "Night",
   Seções: "Sections",
+  Idioma: "Language",
   Perfil: "Profile",
   Trilha: "Trail",
   Currículo: "Résumé (PT)",
   "E-mail": "Email",
   "Formado em ADS pelo IFSP Caraguatatuba": "Systems Analysis and Development graduate, IFSP Caraguatatuba",
-  "Avatar em pixel art: uma capivara de fone de ouvido no notebook":
-    "Pixel art avatar: a capybara wearing headphones at a laptop",
+  "Avatar em pixel art: uma capivara no notebook": "Pixel art avatar: a capybara at a laptop",
 
   // Bem-vindo
   "Bem-vindo": "Welcome",

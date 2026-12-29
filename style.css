@@ -901,3 +901,209 @@ h2 {
     margin-top: -231px;
   }
 }
+.linguas {
+  display: flex;
+  margin: 0 6px;
+  border-left: 2px solid var(--linha);
+  border-right: 2px solid var(--linha);
+}
+.linguas button {
+  gap: 7px;
+  padding: 0 10px;
+}
+.linguas img {
+  image-rendering: pixelated;
+  border: 1px solid var(--linha);
+}
+.linguas [aria-pressed="false"] img {
+  opacity: 0.55;
+}
+.trilha .t-gaviota {
+  background-image: url(img/b-gaviota.png);
+}
+.trilha .t-preguica {
+  background-image: url(img/b-preguica.png);
+}
+.trilha .t-siri {
+  background-image: url(img/b-siri.png);
+}
+.trilha .t-boia {
+  background-image: url(img/b-boia.png);
+}
+.trilha .t-peixe {
+  background-image: url(img/b-peixe.png);
+}
+/* Fauna da noite */
+.vagalumes {
+  display: none;
+}
+[data-hora="noite"] .retrato {
+  background-image: url(img/avatar-noite.png), var(--serra);
+}
+[data-hora="noite"] .trilha .t-gaviota {
+  background-image: url(img/b-coruja.png);
+}
+[data-hora="noite"] .trilha .t-preguica {
+  background-image: url(img/b-morcego.png);
+}
+[data-hora="noite"] .trilha .t-siri {
+  background-image: url(img/b-tartaruga.png);
+}
+[data-hora="noite"] .trilha .t-peixe {
+  background-image: url(img/b-abissal.png);
+}
+[data-hora="noite"] .trilha i {
+  filter: drop-shadow(0 0 1px #f3f6e4);
+}
+[data-hora="noite"] .bicho.gaviota {
+  width: 90px;
+  height: 36px;
+  background-image: url(img/b-coruja.png);
+  animation-name: plana;
+  animation-duration: 12s;
+}
+[data-hora="noite"] .bicho.preguica {
+  width: 48px;
+  height: 51px;
+  right: 44px;
+  bottom: -50px;
+  background-image: url(img/b-morcego.png);
+  transform-origin: 50% 0;
+  animation: balanca 5s ease-in-out infinite alternate;
+}
+[data-hora="noite"] .bicho.siri {
+  width: 96px;
+  height: 44px;
+  top: -42px;
+  background-image: url(img/b-tartaruga.png);
+  animation-duration: 48s;
+  animation-timing-function: steps(150);
+  animation-direction: normal;
+  right: auto;
+  left: 10px;
+  animation-name: rasteja;
+}
+[data-hora="noite"] .bicho.peixe {
+  width: 115px;
+  height: 70px;
+  background-image: url(img/b-abissal.png);
+  filter: drop-shadow(0 0 14px #f2b84a88);
+}
+[data-hora="noite"] .bicho.p2 {
+  width: 56px;
+  height: 52px;
+  background-image: url(img/b-medusa.png);
+  filter: drop-shadow(0 0 12px #b9a8ff);
+  animation: flutua 7s ease-in-out infinite alternate;
+}
+[data-hora="noite"] .vagalumes {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 3px;
+  height: 3px;
+  box-shadow:
+    4vw 60px #f7e27a,
+    9vw 240px #f7e27a,
+    15vw 390px #f7e27a,
+    22vw 30px #f7e27a,
+    36vw 470px #f7e27a,
+    57vw 350px #f7e27a,
+    71vw 440px #f7e27a,
+    86vw 90px #f7e27a,
+    93vw 300px #f7e27a,
+    97vw 20px #f7e27a;
+  filter: drop-shadow(0 0 4px #f7e27a);
+  animation: pisca 3.2s steps(4) infinite alternate;
+}
+[data-hora="noite"] .v2 {
+  box-shadow:
+    2vw 330px #f7e27a,
+    7vw 130px #f7e27a,
+    18vw 480px #f7e27a,
+    28vw 420px #f7e27a,
+    47vw 340px #f7e27a,
+    64vw 480px #f7e27a,
+    83vw 380px #f7e27a,
+    90vw 180px #f7e27a,
+    95vw 430px #f7e27a,
+    99vw 240px #f7e27a;
+  animation-delay: -1.9s;
+  animation-duration: 4.1s;
+}
+@keyframes plana {
+  50% {
+    transform: translate(-90px, 14px);
+  }
+  to {
+    transform: translate(170px, -8px);
+  }
+}
+@keyframes balanca {
+  from {
+    transform: rotate(-5deg);
+  }
+  to {
+    transform: rotate(5deg);
+  }
+}
+@keyframes rasteja {
+  to {
+    transform: translateX(min(620px, 55vw));
+  }
+}
+@keyframes flutua {
+  to {
+    transform: translate(30px, -46px);
+  }
+}
+@keyframes pisca {
+  from {
+    opacity: 0.1;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-hora="noite"] .bicho,
+  [data-hora="noite"] .vagalumes {
+    animation: none !important;
+  }
+}
+@media (max-width: 800px) {
+  .menu button {
+    padding: 0 8px;
+  }
+  .linguas {
+    margin: 0 0 0 4px;
+    border-right: 0;
+  }
+  .linguas button {
+    padding: 0 8px;
+    gap: 5px;
+  }
+  .hora {
+    padding-left: 10px;
+  }
+  [data-hora="noite"] .bicho.gaviota {
+    animation: none;
+  }
+}
+.menu [aria-pressed="true"]:hover,
+.menu [aria-current]:hover,
+.filtro [aria-pressed="true"]:hover {
+  background: var(--musgo);
+  color: var(--creme);
+}
+[data-hora="noite"] .bicho.p2 {
+  left: 72%;
+  top: 470px;
+}
+@media (max-width: 800px) {
+  [data-hora="noite"] .bicho.p2 {
+    left: 62%;
+    top: 600px;
+  }
+}

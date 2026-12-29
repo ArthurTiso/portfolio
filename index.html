@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" data-hora="dia">
+<html lang="pt-BR" data-hora="noite">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -9,6 +9,11 @@
       content="Portfólio de Arthur de Morais, desenvolvedor full stack e ABAP em Caraguatatuba. Projetos web, jogos, dados e SAP."
     />
     <link rel="icon" href="img/b-siri.png" />
+    <script>
+      try {
+        if (localStorage.getItem("hora") === "dia") document.documentElement.dataset.hora = "dia";
+      } catch {}
+    </script>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -18,9 +23,15 @@
         ><a href="#mar">Prêmios</a><a href="#fundo">Contato</a>
       </nav>
       <span class="fim"
-        ><button data-h="dia" aria-pressed="true">Dia</button
-        ><button data-h="noite" aria-pressed="false">Noite</button
-        ><button class="lingua" lang="en" aria-label="View in English">EN</button><span class="hora"></span
+        ><button data-h="noite" aria-pressed="true">Noite</button
+        ><button data-h="dia" aria-pressed="false">Dia</button
+        ><span class="linguas" role="group" aria-label="Idioma"
+          ><button data-l="pt" lang="pt-BR" aria-label="Português" title="Português" aria-pressed="true">
+            <img src="img/bandeira-br.png" width="28" height="20" alt="" />PT</button
+          ><button data-l="en" lang="en" aria-label="English" title="English" aria-pressed="false">
+            <img src="img/bandeira-us.png" width="28" height="20" alt="" />EN
+          </button></span
+        ><span class="hora"></span
       ></span>
     </div>
     <div class="palco">
@@ -56,7 +67,7 @@
               <div
                 class="retrato"
                 role="img"
-                aria-label="Avatar em pixel art: uma capivara de fone de ouvido no notebook"
+                aria-label="Avatar em pixel art: uma capivara no notebook"
               ></div>
               <p class="papel"><b>Arthur de Morais</b><br />Formado em ADS pelo IFSP Caraguatatuba</p>
               <div class="links">
@@ -71,11 +82,11 @@
             <div class="barra">Trilha</div>
             <div class="miolo">
               <nav class="papel trilha" aria-label="Seções">
-                <a href="#serra"><i style="background-image: url(img/b-gaviota.png)"></i>Início</a
-                ><a href="#mata"><i style="background-image: url(img/b-preguica.png)"></i>Skills</a
-                ><a href="#praia"><i style="background-image: url(img/b-siri.png)"></i>Projetos</a
-                ><a href="#mar"><i style="background-image: url(img/b-boia.png)"></i>Prêmios</a
-                ><a href="#fundo"><i style="background-image: url(img/b-peixe.png)"></i>Contato</a>
+                <a href="#serra"><i class="t-gaviota"></i>Início</a
+                ><a href="#mata"><i class="t-preguica"></i>Skills</a
+                ><a href="#praia"><i class="t-siri"></i>Projetos</a
+                ><a href="#mar"><i class="t-boia"></i>Prêmios</a
+                ><a href="#fundo"><i class="t-peixe"></i>Contato</a>
               </nav>
             </div>
           </section>
@@ -83,6 +94,7 @@
       </aside>
       <main>
         <section id="mata" class="s">
+          <i class="vagalumes"></i><i class="vagalumes v2"></i>
           <div class="w c">
             <div class="pend">
               <i class="bicho preguica"></i>

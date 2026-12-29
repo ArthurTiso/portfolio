@@ -12,7 +12,7 @@ let salvo = null;
 try {
   salvo = localStorage.getItem("hora");
 } catch {}
-usar(salvo === "noite" ? "noite" : "dia");
+usar(salvo === "dia" ? "dia" : "noite");
 hb.forEach((b) =>
   b.addEventListener("click", () => {
     usar(b.dataset.h);
@@ -69,29 +69,32 @@ const traduz = (x) =>
 t("[aria-label],[alt],[data-leg],meta[name=description]").forEach((e) =>
   ["aria-label", "alt", "data-leg", "content"].forEach((a) => {
     const pt = e.getAttribute(a);
-    if (!pt || e.matches(".lingua")) return;
+    if (!pt || e.matches("[data-l]")) return;
     const en = traduz(limpo(pt));
     if (en !== pt) alvos.push((v) => e.setAttribute(a, v ? en : pt));
   }),
 );
 const tituloPt = document.title,
-  botao = document.querySelector(".lingua");
+  lb = t("[data-l]");
 const idioma = (v) => {
   ingles = v;
   alvos.forEach((f) => f(v));
   document.documentElement.lang = v ? "en" : "pt-BR";
   document.title = v ? EN[tituloPt] : tituloPt;
-  botao.textContent = v ? "PT" : "EN";
-  botao.lang = v ? "pt-BR" : "en";
-  botao.setAttribute("aria-label", v ? "Ver em português" : "View in English");
+  marcar(
+    lb,
+    lb.find((b) => b.dataset.l === (v ? "en" : "pt")),
+  );
   dispatchEvent(new Event("idioma"));
 };
-botao.addEventListener("click", () => {
-  idioma(!ingles);
-  try {
-    localStorage.setItem("idioma", ingles ? "en" : "pt");
-  } catch {}
-});
+lb.forEach((b) =>
+  b.addEventListener("click", () => {
+    idioma(b.dataset.l === "en");
+    try {
+      localStorage.setItem("idioma", b.dataset.l);
+    } catch {}
+  }),
+);
 const h = document.querySelector(".hora"),
   r = () =>
     (h.textContent = new Date().toLocaleTimeString(ingles ? "en-US" : "pt-BR", {
