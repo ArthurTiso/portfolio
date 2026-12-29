@@ -1,274 +1,655 @@
 <!doctype html>
-<html lang="pt-BR" data-tema="mata">
+<html lang="pt-BR" data-hora="dia">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Arthur de Morais | Portfólio</title>
+    <meta
+      name="description"
+      content="Portfólio de Arthur de Morais, desenvolvedor full stack e ABAP em Caraguatatuba. Projetos web, jogos, dados e SAP."
+    />
+    <link rel="icon" href="img/b-siri.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <nav class="menu" aria-label="Principal">
-      <span class="nav"
-        ><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#premios">Prêmios</a
-        ><a href="#contato">Contato</a></span
-      ><span class="fim"
-        ><button data-tema="mata" aria-pressed="true">Mata</button
-        ><button data-tema="mar" aria-pressed="false">Mar</button><button>PT / EN</button
-        ><span class="hora px"></span
+    <div class="menu">
+      <nav class="nav" aria-label="Seções">
+        <a href="#serra">Início</a><a href="#mata">Skills</a><a href="#praia">Projetos</a
+        ><a href="#mar">Prêmios</a><a href="#fundo">Contato</a>
+      </nav>
+      <span class="fim"
+        ><button data-h="dia" aria-pressed="true">Dia</button
+        ><button data-h="noite" aria-pressed="false">Noite</button
+        ><button disabled title="Versão em inglês em breve">PT / EN</button><span class="hora"></span
       ></span>
-    </nav>
-    <header class="topo">
-      <h1>Arthur de Morais</h1>
-      <p>Desenvolvedor de software em Caraguatatuba, SP</p>
-    </header>
-    <main class="grade">
-      <div class="col">
-        <section class="win" id="contato">
-          <div class="bar">Perfil</div>
-          <div class="corpo">
-            <div class="foto falta"><span>sua foto aqui</span></div>
-            <div class="papel">
-              <b>Formado em Análise e Desenvolvimento de Sistemas</b><br />IFSP Campus Caraguatatuba
+    </div>
+    <div class="palco">
+      <header id="serra" class="s">
+        <i class="bicho gaviota"></i>
+        <div class="w topo">
+          <h1>Arthur de Morais</h1>
+          <p class="sub">Desenvolvedor full stack e ABAP. Faço sites, jogos e projetos de dados.</p>
+        </div>
+        <div class="w c boas">
+          <section class="jan">
+            <div class="barra">Bem-vindo</div>
+            <div class="miolo">
+              <div class="papel">
+                <h2>Oi, eu sou o Arthur.</h2>
+                <p>
+                  Sou formado em Análise e Desenvolvimento de Sistemas. Boa parte do que faço nasceu de um
+                  problema por perto: a sala de aula, a escola em que estagiei, um concurso do campus.
+                </p>
+                <p>
+                  Este site é uma descida por Caraguatatuba. Começa na serra, passa pela mata e pela praia,
+                  onde estão os projetos, e termina no fundo do mar.
+                </p>
+              </div>
             </div>
-            <div class="links">
-              <a class="btn p falta" href="#">Baixar currículo</a
-              ><a class="btn" href="https://github.com/ArthurTiso">GitHub</a
-              ><a class="btn" href="https://www.linkedin.com/in/arthur-de-morais-marques/">LinkedIn</a
-              ><a class="btn falta" href="#">E-mail</a>
+          </section>
+        </div>
+      </header>
+      <aside>
+        <div class="gruda">
+          <section class="jan">
+            <div class="barra">Perfil</div>
+            <div class="miolo">
+              <div
+                class="retrato"
+                role="img"
+                aria-label="Avatar em pixel art: uma capivara de fone de ouvido no notebook"
+              ></div>
+              <p class="papel"><b>Arthur de Morais</b><br />Formado em ADS pelo IFSP Caraguatatuba</p>
+              <div class="links">
+                <a class="b cheio" href="curriculo.pdf">Currículo</a
+                ><a class="b" href="mailto:arthurdemorais2012@gmail.com">E-mail</a
+                ><a class="b" href="https://github.com/ArthurTiso">GitHub</a
+                ><a class="b" href="https://www.linkedin.com/in/arthur-de-morais-marques/">LinkedIn</a>
+              </div>
+            </div>
+          </section>
+          <section class="jan mapa">
+            <div class="barra">Trilha</div>
+            <div class="miolo">
+              <nav class="papel trilha" aria-label="Seções">
+                <a href="#serra"><i style="background-image: url(img/b-gaviota.png)"></i>Início</a
+                ><a href="#mata"><i style="background-image: url(img/b-preguica.png)"></i>Skills</a
+                ><a href="#praia"><i style="background-image: url(img/b-siri.png)"></i>Projetos</a
+                ><a href="#mar"><i style="background-image: url(img/b-boia.png)"></i>Prêmios</a
+                ><a href="#fundo"><i style="background-image: url(img/b-peixe.png)"></i>Contato</a>
+              </nav>
+            </div>
+          </section>
+        </div>
+      </aside>
+      <main>
+        <section id="mata" class="s">
+          <div class="w c">
+            <div class="pend">
+              <i class="bicho preguica"></i>
+              <section class="jan">
+                <div class="barra">Habilidades</div>
+                <div class="miolo">
+                  <dl class="papel hab">
+                    <div>
+                      <dt>Front-end</dt>
+                      <dd>JavaScript, TypeScript, React, Next.js</dd>
+                    </div>
+                    <div>
+                      <dt>Back-end</dt>
+                      <dd>Node.js, Express, Java, Prisma, APIs REST</dd>
+                    </div>
+                    <div>
+                      <dt>SAP</dt>
+                      <dd>ABAP OO, CDS Views, RAP, OData, Fiori Elements</dd>
+                    </div>
+                    <div>
+                      <dt>Dados e IA</dt>
+                      <dd>Python, Pandas, SQL, PostgreSQL, integração com LLM</dd>
+                    </div>
+                    <div>
+                      <dt>Embarcados e redes</dt>
+                      <dd>Arduino, Raspberry Pi, fundamentos de redes</dd>
+                    </div>
+                    <div>
+                      <dt>Ferramentas</dt>
+                      <dd>Git, Docker, Linux, GameMaker, Scrum</dd>
+                    </div>
+                  </dl>
+                </div>
+              </section>
+            </div>
+            <section class="jan">
+              <div class="barra">Experiência</div>
+              <div class="miolo">
+                <div class="papel xp">
+                  <div>
+                    <h3>Professor de Fundamentos de Redes</h3>
+                    <p class="meta">OSC Fazendo o Futuro, set. a dez. de 2026</p>
+                    <p>
+                      Curso para 20 jovens iniciantes, com material didático, provas e guias no Packet Tracer
+                      feitos por mim.
+                    </p>
+                  </div>
+                  <div>
+                    <h3>Estagiário de TI</h3>
+                    <p class="meta">Prefeitura de Caraguatatuba, nov. de 2024 a nov. de 2026</p>
+                    <p>
+                      Suporte e aulas de informática em escola municipal. Criei o gerador de certificados e o
+                      site de votação do mascote, usado em 11 salas.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+        <section id="praia" class="s">
+          <div class="w c">
+            <h2>Projetos</h2>
+            <div class="filtro">
+              <button class="b" data-f="" aria-pressed="true">Todos</button
+              ><button class="b" data-f="web" aria-pressed="false">Web</button
+              ><button class="b" data-f="dados" aria-pressed="false">Dados e automação</button
+              ><button class="b" data-f="jogos" aria-pressed="false">Jogos</button
+              ><button class="b" data-f="sap" aria-pressed="false">SAP</button>
+            </div>
+            <div class="feed">
+              <i class="bicho siri"></i>
+              <article class="jan post capa" id="coleta" data-t="jogos" aria-label="Coleta Maluca">
+                <div class="barra">Coleta Maluca</div>
+                <div class="miolo">
+                  <div class="gal" role="group" aria-label="Imagens de Coleta Maluca">
+                    <div class="fita" tabindex="0">
+                      <button class="foto" data-leg="Menu principal" aria-label="Ampliar: Menu principal">
+                        <img src="img/coleta-1.webp" alt="Menu principal" /></button
+                      ><button
+                        class="foto"
+                        data-leg="Mapa das fases em Caraguatatuba"
+                        aria-label="Ampliar: Mapa das fases em Caraguatatuba"
+                      >
+                        <img
+                          src="img/coleta-2.webp"
+                          alt="Mapa das fases em Caraguatatuba"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Fase 2, com a montagem do robô"
+                        aria-label="Ampliar: Fase 2, com a montagem do robô"
+                      >
+                        <img
+                          src="img/coleta-3.webp"
+                          alt="Fase 2, com a montagem do robô"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Escolha das cientistas"
+                        aria-label="Ampliar: Escolha das cientistas"
+                      >
+                        <img src="img/coleta-4.webp" alt="Escolha das cientistas" loading="lazy" />
+                      </button>
+                    </div>
+                    <div class="ctrl">
+                      <button data-d="-1" aria-label="Imagem anterior">‹</button>
+                      <p><span class="num">1/4</span> <span class="leg">Menu principal</span></p>
+                      <button data-d="1" aria-label="Próxima imagem">›</button>
+                    </div>
+                  </div>
+                  <div class="papel">
+                    <p class="meta">Jogos, 2026</p>
+                    <p class="selo">Vencedor da Game Jam do IFSP Caraguatatuba 2026</p>
+                    <p>
+                      Jogo cooperativo de reciclagem em ritmo frenético, ambientado em Caraguatatuba. São
+                      cinco fases de dois minutos, com modos solo, em dupla no mesmo teclado e em rede local.
+                      Fui auxiliar de programação e arte em uma equipe de quatro pessoas.
+                    </p>
+                    <p class="tags"><span>GameMaker</span><span>GML</span></p>
+                    <p class="acoes">
+                      <a class="b" href="https://github.com/felsslef/GameJamIf2026">Ver código</a>
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article class="jan post" id="studymons" data-t="web jogos" aria-label="Studymons">
+                <div class="barra">Studymons</div>
+                <div class="miolo">
+                  <div class="gal" role="group" aria-label="Imagens de Studymons">
+                    <div class="fita" tabindex="0">
+                      <button
+                        class="foto"
+                        data-leg="Tela de jogos do aluno"
+                        aria-label="Ampliar: Tela de jogos do aluno"
+                      >
+                        <img src="img/studymons-1.webp" alt="Tela de jogos do aluno" loading="lazy" /></button
+                      ><button
+                        class="foto"
+                        data-leg="CombateQuiz, a batalha de perguntas"
+                        aria-label="Ampliar: CombateQuiz, a batalha de perguntas"
+                      >
+                        <img
+                          src="img/studymons-2.webp"
+                          alt="CombateQuiz, a batalha de perguntas"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Math Ship, o jogo de matemática"
+                        aria-label="Ampliar: Math Ship, o jogo de matemática"
+                      >
+                        <img
+                          src="img/studymons-3.webp"
+                          alt="Math Ship, o jogo de matemática"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Painel do gestor"
+                        aria-label="Ampliar: Painel do gestor"
+                      >
+                        <img src="img/studymons-4.webp" alt="Painel do gestor" loading="lazy" />
+                      </button>
+                    </div>
+                    <div class="ctrl">
+                      <button data-d="-1" aria-label="Imagem anterior">‹</button>
+                      <p><span class="num">1/4</span> <span class="leg">Tela de jogos do aluno</span></p>
+                      <button data-d="1" aria-label="Próxima imagem">›</button>
+                    </div>
+                  </div>
+                  <div class="papel">
+                    <p class="meta">Web e Jogos, 2026</p>
+                    <p>
+                      Plataforma que transforma o conteúdo do ensino fundamental em um RPG: cada matéria tem
+                      uma criatura e as avaliações viram batalhas. Feita em 30 horas no Hackathon IFSP 2026.
+                      Fui líder e Product Owner, coordenando a equipe, o front-end e o back-end.
+                    </p>
+                    <p class="tags">
+                      <span>Next.js</span><span>React</span><span>Prisma</span><span>PostgreSQL</span>
+                    </p>
+                    <p class="acoes">
+                      <a class="b cheio" href="https://studymons.vercel.app">Abrir projeto</a
+                      ><a class="b" href="https://github.com/vinikyo/studymons">Ver código</a>
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article class="jan post" id="spino" data-t="dados" aria-label="Spino, Módulo 2">
+                <div class="barra">Spino, Módulo 2</div>
+                <div class="miolo">
+                  <div class="gal" role="group" aria-label="Imagens de Spino, Módulo 2">
+                    <div class="fita" tabindex="0">
+                      <button
+                        class="foto"
+                        data-leg="Equipe do Spino com a estrutura de ensaio e o painel no notebook"
+                        aria-label="Ampliar: Equipe do Spino com a estrutura de ensaio e o painel no notebook"
+                      >
+                        <img
+                          src="img/spino-1.webp"
+                          alt="Equipe do Spino com a estrutura de ensaio e o painel no notebook"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Painel no momento da ruptura (ensaio simulado)"
+                        aria-label="Ampliar: Painel no momento da ruptura (ensaio simulado)"
+                      >
+                        <img
+                          src="img/spino-2.webp"
+                          alt="Painel no momento da ruptura (ensaio simulado)"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Painel durante o carregamento (ensaio simulado)"
+                        aria-label="Ampliar: Painel durante o carregamento (ensaio simulado)"
+                      >
+                        <img
+                          src="img/spino-3.webp"
+                          alt="Painel durante o carregamento (ensaio simulado)"
+                          loading="lazy"
+                        />
+                      </button>
+                    </div>
+                    <div class="ctrl">
+                      <button data-d="-1" aria-label="Imagem anterior">‹</button>
+                      <p>
+                        <span class="num">1/3</span>
+                        <span class="leg"
+                          >Equipe do Spino com a estrutura de ensaio e o painel no notebook</span
+                        >
+                      </p>
+                      <button data-d="1" aria-label="Próxima imagem">›</button>
+                    </div>
+                  </div>
+                  <div class="papel">
+                    <p class="meta">Dados e automação, 2026</p>
+                    <p>
+                      Telemetria em tempo real para o concurso de pontes de palito do IFSP. Fiz o módulo de
+                      processamento local: ele lê a balança do Arduino, detecta a ruptura da ponte, mostra
+                      tudo em um painel Streamlit e envia os dados à plataforma web. Rodou na competição de
+                      outubro de 2026.
+                    </p>
+                    <p class="tags">
+                      <span>Python</span><span>Streamlit</span><span>Raspberry Pi</span><span>Arduino</span>
+                    </p>
+                    <p class="acoes">
+                      <a class="b" href="https://github.com/ArthurTiso/TriceratopsV1-Base">Ver código</a>
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article class="jan post" id="voos" data-t="sap" aria-label="Gestão de Preços de Voos">
+                <div class="barra">Gestão de Preços de Voos</div>
+                <div class="miolo">
+                  <div class="gal" role="group" aria-label="Imagens de Gestão de Preços de Voos">
+                    <div class="fita" tabindex="0">
+                      <button
+                        class="foto"
+                        data-leg="Código da validação de preço"
+                        aria-label="Ampliar: Código da validação de preço"
+                      >
+                        <img
+                          src="img/voos-1.webp"
+                          alt="Código da validação de preço"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Saída de outro exercício do curso, executado fora do SAP"
+                        aria-label="Ampliar: Saída de outro exercício do curso, executado fora do SAP"
+                      >
+                        <img
+                          src="img/voos-2.webp"
+                          alt="Saída de outro exercício do curso, executado fora do SAP"
+                          loading="lazy"
+                        />
+                      </button>
+                    </div>
+                    <div class="ctrl">
+                      <button data-d="-1" aria-label="Imagem anterior">‹</button>
+                      <p>
+                        <span class="num">1/2</span> <span class="leg">Código da validação de preço</span>
+                      </p>
+                      <button data-d="1" aria-label="Próxima imagem">›</button>
+                    </div>
+                  </div>
+                  <div class="papel">
+                    <p class="meta">SAP, 2026</p>
+                    <p>
+                      Serviço OData criado com o modelo RAP no curso Learning Basic ABAP Programming, da SAP.
+                      A validação que escrevi bloqueia preços zerados ou negativos, e a tela Fiori foi
+                      ajustada para quem só precisa editar preços.
+                    </p>
+                    <p class="tags">
+                      <span>ABAP</span><span>RAP</span><span>CDS Views</span><span>OData</span
+                      ><span>Fiori Elements</span>
+                    </p>
+                    <p class="acoes">
+                      <a class="b" href="https://github.com/ArthurTiso/Basic-ABAP-Programming-Course"
+                        >Ver código</a
+                      >
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article class="jan post" id="ouviu" data-t="web jogos" aria-label="Ouviu?">
+                <div class="barra">Ouviu?</div>
+                <div class="miolo">
+                  <div class="gal" role="group" aria-label="Imagens de Ouviu?">
+                    <div class="fita" tabindex="0">
+                      <button class="foto" data-leg="Tela inicial" aria-label="Ampliar: Tela inicial">
+                        <img src="img/ouviu-1.webp" alt="Tela inicial" loading="lazy" /></button
+                      ><button
+                        class="foto"
+                        data-leg="Escolha das músicas no modo sem conta"
+                        aria-label="Ampliar: Escolha das músicas no modo sem conta"
+                      >
+                        <img
+                          src="img/ouviu-2.webp"
+                          alt="Escolha das músicas no modo sem conta"
+                          loading="lazy"
+                        />
+                      </button>
+                    </div>
+                    <div class="ctrl">
+                      <button data-d="-1" aria-label="Imagem anterior">‹</button>
+                      <p><span class="num">1/2</span> <span class="leg">Tela inicial</span></p>
+                      <button data-d="1" aria-label="Próxima imagem">›</button>
+                    </div>
+                  </div>
+                  <div class="papel">
+                    <p class="meta">Web e Jogos, 2026</p>
+                    <p>
+                      Jogo de adivinhar a música pelos primeiros segundos, a partir de meio segundo de áudio.
+                      Usa as músicas da sua conta do Spotify ou funciona sem login, com as paradas e playlists
+                      públicas.
+                    </p>
+                    <p class="tags">
+                      <span>React</span><span>TypeScript</span><span>Vite</span><span>PWA</span>
+                    </p>
+                    <p class="acoes">
+                      <a class="b cheio" href="https://guess-spotify.vercel.app">Abrir projeto</a
+                      ><a class="b" href="https://github.com/ArthurTiso/Guess-Spotify">Ver código</a>
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article class="jan post" id="carcdsi" data-t="dados" aria-label="Popularidade no Spotify">
+                <div class="barra">Popularidade no Spotify</div>
+                <div class="miolo">
+                  <div class="gal" role="group" aria-label="Imagens de Popularidade no Spotify">
+                    <div class="fita" tabindex="0">
+                      <button
+                        class="foto"
+                        data-leg="Assistente que prevê a partir de uma descrição"
+                        aria-label="Ampliar: Assistente que prevê a partir de uma descrição"
+                      >
+                        <img
+                          src="img/carcdsi-1.webp"
+                          alt="Assistente que prevê a partir de uma descrição"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Popularidade real e prevista, com o peso de cada fator"
+                        aria-label="Ampliar: Popularidade real e prevista, com o peso de cada fator"
+                      >
+                        <img
+                          src="img/carcdsi-2.webp"
+                          alt="Popularidade real e prevista, com o peso de cada fator"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Músicas que soam parecido"
+                        aria-label="Ampliar: Músicas que soam parecido"
+                      >
+                        <img src="img/carcdsi-3.webp" alt="Músicas que soam parecido" loading="lazy" />
+                      </button>
+                    </div>
+                    <div class="ctrl">
+                      <button data-d="-1" aria-label="Imagem anterior">‹</button>
+                      <p>
+                        <span class="num">1/3</span>
+                        <span class="leg">Assistente que prevê a partir de uma descrição</span>
+                      </p>
+                      <button data-d="1" aria-label="Próxima imagem">›</button>
+                    </div>
+                  </div>
+                  <div class="papel">
+                    <p class="meta">Dados e automação, 2026</p>
+                    <p>
+                      Estima de 0 a 100 a popularidade de uma música pelo gênero e pelo áudio. Cada previsão é
+                      explicada com SHAP, e uma LLM traduz o resultado em linguagem comum. O melhor modelo
+                      erra em média 9,2 pontos. Projeto final da faculdade, em dupla.
+                    </p>
+                    <p class="tags">
+                      <span>Python</span><span>scikit-learn</span><span>SHAP</span><span>Streamlit</span>
+                    </p>
+                    <p class="acoes">
+                      <a class="b" href="https://github.com/ArthurTiso/carcdsi-spotify-popularity"
+                        >Ver código</a
+                      >
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article class="jan post" id="pokedex" data-t="web" aria-label="Pokédex Web">
+                <div class="barra">Pokédex Web</div>
+                <div class="miolo">
+                  <div class="gal" role="group" aria-label="Imagens de Pokédex Web">
+                    <div class="fita" tabindex="0">
+                      <button
+                        class="foto"
+                        data-leg="Coleção de pokémons"
+                        aria-label="Ampliar: Coleção de pokémons"
+                      >
+                        <img src="img/pokedex-1.webp" alt="Coleção de pokémons" loading="lazy" /></button
+                      ><button
+                        class="foto"
+                        data-leg="Modo escuro, como convidado"
+                        aria-label="Ampliar: Modo escuro, como convidado"
+                      >
+                        <img
+                          src="img/pokedex-2.webp"
+                          alt="Modo escuro, como convidado"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Pokémons por região"
+                        aria-label="Ampliar: Pokémons por região"
+                      >
+                        <img src="img/pokedex-3.webp" alt="Pokémons por região" loading="lazy" />
+                      </button>
+                    </div>
+                    <div class="ctrl">
+                      <button data-d="-1" aria-label="Imagem anterior">‹</button>
+                      <p><span class="num">1/3</span> <span class="leg">Coleção de pokémons</span></p>
+                      <button data-d="1" aria-label="Próxima imagem">›</button>
+                    </div>
+                  </div>
+                  <div class="papel">
+                    <p class="meta">Web, 2026</p>
+                    <p>
+                      Aplicação full stack para cadastrar pokémons, organizá-los por região e montar times de
+                      até seis. Tem login, modo claro e escuro e um modo convidado para testar sem criar
+                      conta.
+                    </p>
+                    <p class="tags">
+                      <span>React</span><span>Express</span><span>Prisma</span><span>PostgreSQL</span>
+                    </p>
+                    <p class="acoes">
+                      <a class="b cheio" href="https://projeto-pokedex-web2.vercel.app">Abrir projeto</a
+                      ><a class="b" href="https://github.com/ArthurTiso/projeto-pokedex-Web2">Ver código</a>
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article class="jan post" id="certificados" data-t="dados" aria-label="Gerador de Certificados">
+                <div class="barra">Gerador de Certificados</div>
+                <div class="miolo">
+                  <div class="gal" role="group" aria-label="Imagens de Gerador de Certificados">
+                    <div class="fita" tabindex="0">
+                      <button
+                        class="foto"
+                        data-leg="Configuração do certificado"
+                        aria-label="Ampliar: Configuração do certificado"
+                      >
+                        <img
+                          src="img/certificados-1.webp"
+                          alt="Configuração do certificado"
+                          loading="lazy"
+                        /></button
+                      ><button
+                        class="foto"
+                        data-leg="Pré-visualização do modelo"
+                        aria-label="Ampliar: Pré-visualização do modelo"
+                      >
+                        <img src="img/certificados-2.webp" alt="Pré-visualização do modelo" loading="lazy" />
+                      </button>
+                    </div>
+                    <div class="ctrl">
+                      <button data-d="-1" aria-label="Imagem anterior">‹</button>
+                      <p><span class="num">1/2</span> <span class="leg">Configuração do certificado</span></p>
+                      <button data-d="1" aria-label="Próxima imagem">›</button>
+                    </div>
+                  </div>
+                  <div class="papel">
+                    <p class="meta">Dados e automação, 2025</p>
+                    <p>
+                      Criado para a escola em que estagiei: coloca os nomes de uma planilha sobre um modelo e
+                      exporta em PDF. Substituiu a edição manual e emitiu mais de 120 certificados de uma só
+                      vez.
+                    </p>
+                    <p class="tags"><span>Python</span><span>Streamlit</span><span>Pandas</span></p>
+                    <p class="acoes">
+                      <a class="b cheio" href="https://certificadorv1.streamlit.app/">Abrir projeto</a
+                      ><a class="b" href="https://github.com/ArthurTiso/Gerador-de-Certificados"
+                        >Ver código</a
+                      >
+                    </p>
+                  </div>
+                </div>
+              </article>
             </div>
           </div>
         </section>
-        <section class="win">
-          <div class="bar">Habilidades</div>
-          <div class="corpo sk">
-            <h3>Front-end</h3>
-            <div class="tags">
-              <span class="tag">JavaScript</span><span class="tag">TypeScript</span
-              ><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Tailwind</span>
-            </div>
-            <h3>Back-end</h3>
-            <div class="tags">
-              <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PHP</span
-              ><span class="tag">Laravel</span><span class="tag">Prisma</span>
-            </div>
-            <h3>Dados</h3>
-            <div class="tags">
-              <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">SQL</span
-              ><span class="tag">PostgreSQL</span>
-            </div>
-            <h3>Ferramentas</h3>
-            <div class="tags">
-              <span class="tag">Git</span><span class="tag">Docker</span><span class="tag">Vercel</span
-              ><span class="tag">GameMaker</span>
-            </div>
-          </div>
-        </section>
-      </div>
-      <div class="col">
-        <section class="win intro" id="sobre">
-          <div class="bar">Bem-vindo</div>
-          <div class="corpo">
-            <div class="papel">
-              <h2>Oi, eu sou o Arthur.</h2>
-              <p>
-                Faço sites, jogos e projetos de dados. Boa parte nasceu de um problema por perto: a sala de
-                aula, a escola em que estagiei, um concurso do campus.
-              </p>
-              <p>Aqui embaixo estão os projetos que escolhi para mostrar.</p>
-            </div>
-            <div class="filtro" id="projetos">
-              <button class="btn" data-f="" aria-pressed="true">Todos</button
-              ><button class="btn" data-f="web" aria-pressed="false">Web</button
-              ><button class="btn" data-f="dados" aria-pressed="false">Dados e automação</button
-              ><button class="btn" data-f="jogos" aria-pressed="false">Jogos</button>
+        <section id="mar" class="s">
+          <div class="w c">
+            <h2>Prêmios</h2>
+            <div class="boias">
+              <section class="jan boia">
+                <div class="barra">Primeiro lugar</div>
+                <div class="miolo">
+                  <div class="papel"><b>Game Jam IFSP 2026</b><br />Coleta Maluca</div>
+                </div>
+              </section>
+              <section class="jan boia">
+                <div class="barra">Primeiro lugar</div>
+                <div class="miolo">
+                  <div class="papel"><b>Game Jam IFSP 2025</b><br />Capis vs Lixos</div>
+                </div>
+              </section>
+              <section class="jan boia">
+                <div class="barra">Segundo lugar</div>
+                <div class="miolo">
+                  <div class="papel"><b>Hackathon 2025</b><br />ConecTur</div>
+                </div>
+              </section>
             </div>
           </div>
         </section>
-        <article class="win post" id="coleta" data-t="jogos">
-          <div class="bar">Jogo</div>
-          <div class="corpo">
-            <img src="img/coleta.webp" alt="Menu principal do jogo Coleta Maluca" />
-            <div class="papel">
-              <span class="selo">★ Vencedor da Game Jam do IFSP Caraguatatuba 2026</span>
-              <h2>Coleta Maluca</h2>
-              <p class="meta">GameMaker · 2026</p>
-              <p>
-                Jogo cooperativo de reciclagem em ritmo frenético, ambientado em Caraguatatuba. São cinco
-                fases de dois minutos, com modos solo, em dupla no mesmo teclado e em rede local. Fui auxiliar
-                de programação e arte em uma equipe de quatro pessoas.
-              </p>
-            </div>
-            <div class="pe">
-              <div class="tags"><span class="tag">GameMaker</span><span class="tag">GML</span></div>
-              <div class="a"><a class="btn" href="https://github.com/felsslef/GameJamIf2026">Código</a></div>
-            </div>
-          </div>
-        </article>
-        <article class="win post" id="studymons" data-t="web jogos">
-          <div class="bar">Jogo</div>
-          <div class="corpo">
-            <img src="img/studymons.webp" alt="Tela de jogos do Studymons" />
-            <div class="papel">
-              <h2>Studymons</h2>
-              <p class="meta">Next.js · 2026</p>
-              <p>
-                Plataforma que transforma o conteúdo do ensino fundamental em um RPG: cada matéria tem uma
-                criatura e as avaliações viram batalhas. Feita em 30 horas no Hackathon 2026 do IFSP, em
-                parceria com a Secretaria da Educação de Caraguatatuba.
-              </p>
-            </div>
-            <div class="pe">
-              <div class="tags">
-                <span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Prisma</span
-                ><span class="tag">PostgreSQL</span>
-              </div>
-              <div class="a"><a class="btn p" href="https://studymons.vercel.app">Abrir projeto</a></div>
-            </div>
-          </div>
-        </article>
-        <article class="win post" id="ouviu" data-t="web jogos">
-          <div class="bar">Jogo</div>
-          <div class="corpo">
-            <img src="img/ouviu.webp" alt="Tela inicial do jogo Ouviu?" />
-            <div class="papel">
-              <h2>Ouviu?</h2>
-              <p class="meta">React e TypeScript · 2026</p>
-              <p>
-                Jogo de adivinhar a música pelos primeiros segundos, a partir de meio segundo de áudio.
-                Funciona com as músicas da sua conta do Spotify ou sem login, com as paradas e playlists
-                públicas.
-              </p>
-            </div>
-            <div class="pe">
-              <div class="tags">
-                <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span
-                ><span class="tag">PWA</span>
-              </div>
-              <div class="a">
-                <a class="btn" href="https://github.com/ArthurTiso/Guess-Spotify">Código</a>
+      </main>
+      <footer id="fundo" class="s">
+        <i class="bicho peixe"></i><i class="bicho peixe p2"></i>
+        <div class="w c">
+          <section class="jan">
+            <div class="barra">Contato</div>
+            <div class="miolo">
+              <div class="papel">
+                <h2>Chegou até o fundo?<br />Vamos conversar.</h2>
+                <p>Escreva para <b>arthurdemorais2012@gmail.com</b>.</p>
+                <p class="acoes">
+                  <a class="b cheio" href="mailto:arthurdemorais2012@gmail.com">Mandar e-mail</a
+                  ><a class="b" href="https://www.linkedin.com/in/arthur-de-morais-marques/">LinkedIn</a
+                  ><a class="b" href="https://github.com/ArthurTiso">GitHub</a
+                  ><a class="b" href="#serra">Voltar à serra</a>
+                </p>
               </div>
             </div>
-          </div>
-        </article>
-        <article class="win post" id="carcdsi" data-t="dados">
-          <div class="bar">Dados e automação</div>
-          <div class="corpo">
-            <img src="img/carcdsi.webp" alt="Assistente que prevê a popularidade de uma música" />
-            <div class="papel">
-              <h2>Popularidade no Spotify</h2>
-              <p class="meta">Machine learning e LLM · 2026</p>
-              <p>
-                Estima de 0 a 100 a popularidade de uma música pelo gênero e pelas características do áudio.
-                Cada previsão é explicada com SHAP, e uma LLM traduz o resultado em linguagem comum. O melhor
-                modelo erra em média 9,2 pontos.
-              </p>
-            </div>
-            <div class="pe">
-              <div class="tags">
-                <span class="tag">Python</span><span class="tag">scikit-learn</span
-                ><span class="tag">SHAP</span><span class="tag">Streamlit</span>
-              </div>
-              <div class="a">
-                <a class="btn" href="https://github.com/ArthurTiso/carcdsi-spotify-popularity">Código</a>
-              </div>
-            </div>
-          </div>
-        </article>
-        <article class="win post" id="spino" data-t="dados web">
-          <div class="bar">Web</div>
-          <div class="corpo">
-            <img src="img/spino.webp" alt="Pontes de palito do concurso" />
-            <div class="papel">
-              <h2>Projeto Spino</h2>
-              <p class="meta">Laravel e React · 2026</p>
-              <p>
-                Sistema do Concurso de Pontes de Palito do IFSP Caraguatatuba. Reúne inscrições, avaliação dos
-                juízes e um placar público, com o gráfico de carga da ponte durante o ensaio de ruptura.
-              </p>
-            </div>
-            <div class="pe">
-              <div class="tags">
-                <span class="tag">Laravel</span><span class="tag">React</span><span class="tag">Inertia</span
-                ><span class="tag">Docker</span>
-              </div>
-              <div class="a"><a class="btn" href="https://github.com/Projeto-Spino/spino-web">Código</a></div>
-            </div>
-          </div>
-        </article>
-        <article class="win post" id="pokedex" data-t="web">
-          <div class="bar">Web</div>
-          <div class="corpo">
-            <img src="img/pokedex.webp" alt="Coleção de pokémons da Pokédex Web" />
-            <div class="papel">
-              <h2>Pokédex Web</h2>
-              <p class="meta">React e Express · 2026</p>
-              <p>
-                Aplicação full stack para cadastrar pokémons, organizá-los por região e montar times de até
-                seis. Tem login, modo claro e escuro e um modo convidado para testar sem criar conta.
-              </p>
-            </div>
-            <div class="pe">
-              <div class="tags">
-                <span class="tag">React</span><span class="tag">Express</span><span class="tag">Prisma</span
-                ><span class="tag">PostgreSQL</span>
-              </div>
-              <div class="a">
-                <a class="btn" href="https://github.com/ArthurTiso/projeto-pokedex-Web2">Código</a
-                ><a class="btn p" href="https://projeto-pokedex-web2.vercel.app">Abrir projeto</a>
-              </div>
-            </div>
-          </div>
-        </article>
-        <article class="win post" id="certificados" data-t="dados">
-          <div class="bar">Dados e automação</div>
-          <div class="corpo">
-            <img src="img/certificados.webp" alt="Tela do Gerador de Certificados" />
-            <div class="papel">
-              <h2>Gerador de Certificados</h2>
-              <p class="meta">Python</p>
-              <p>
-                Criado para a escola em que estagiei: coloca os nomes de uma planilha sobre um modelo e
-                exporta tudo em PDF, sem editar certificado por certificado.
-              </p>
-            </div>
-            <div class="pe">
-              <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span></div>
-              <div class="a">
-                <a class="btn" href="https://github.com/ArthurTiso/Gerador-de-Certificados">Código</a
-                ><a class="btn p" href="https://certificadorv1.streamlit.app/">Abrir projeto</a>
-              </div>
-            </div>
-          </div>
-        </article>
-      </div>
-      <div class="col dir">
-        <section class="win" id="premios">
-          <div class="bar">Prêmios</div>
-          <div class="corpo">
-            <ul class="papel pr" style="padding: 0">
-              <li><b>Primeiro lugar, Game Jam IFSP 2026</b><span>Coleta Maluca</span></li>
-              <li><b>Segundo lugar, Hackathon</b><span>ConecTur</span></li>
-              <li class="falta"><b>Segunda game jam</b><span>nome, ano e colocação a confirmar</span></li>
-            </ul>
-          </div>
-        </section>
-        <section class="win">
-          <div class="bar">Ir direto para</div>
-          <div class="corpo">
-            <ul class="papel lista">
-              <li><a href="#coleta">Coleta Maluca</a></li>
-              <li><a href="#studymons">Studymons</a></li>
-              <li><a href="#ouviu">Ouviu?</a></li>
-              <li><a href="#carcdsi">Popularidade no Spotify</a></li>
-              <li><a href="#spino">Projeto Spino</a></li>
-              <li><a href="#pokedex">Pokédex Web</a></li>
-              <li><a href="#certificados">Gerador de Certificados</a></li>
-            </ul>
-          </div>
-        </section>
-      </div>
-    </main>
-    <footer>Feito em Caraguatatuba, entre a serra e o mar.</footer>
+          </section>
+          <p class="selinhos">
+            <span>Feito em<br />HTML puro</span><span>Caraguá<br />SP</span><span>Sem<br />rastreadores</span>
+          </p>
+        </div>
+      </footer>
+    </div>
+    <dialog class="zoom" aria-label="Imagem ampliada">
+      <form method="dialog" class="barra"><span></span><button aria-label="Fechar">Fechar</button></form>
+      <img alt="" />
+    </dialog>
     <script src="script.js"></script>
   </body>
 </html>
