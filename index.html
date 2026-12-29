@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="mata">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Arthur de Morais | Portfólio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="menu" aria-label="Principal">
+      <span class="nav"
+        ><a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#premios">Prêmios</a
+        ><a href="#contato">Contato</a></span
+      ><span class="fim"
+        ><button data-tema="mata" aria-pressed="true">Mata</button
+        ><button data-tema="mar" aria-pressed="false">Mar</button><button>PT / EN</button
+        ><span class="hora px"></span
+      ></span>
+    </nav>
+    <header class="topo">
+      <h1>Arthur de Morais</h1>
+      <p>Desenvolvedor de software em Caraguatatuba, SP</p>
+    </header>
+    <main class="grade">
+      <div class="col">
+        <section class="win" id="contato">
+          <div class="bar">Perfil</div>
+          <div class="corpo">
+            <div class="foto falta"><span>sua foto aqui</span></div>
+            <div class="papel">
+              <b>Formado em Análise e Desenvolvimento de Sistemas</b><br />IFSP Campus Caraguatatuba
+            </div>
+            <div class="links">
+              <a class="btn p falta" href="#">Baixar currículo</a
+              ><a class="btn" href="https://github.com/ArthurTiso">GitHub</a
+              ><a class="btn" href="https://www.linkedin.com/in/arthur-de-morais-marques/">LinkedIn</a
+              ><a class="btn falta" href="#">E-mail</a>
+            </div>
+          </div>
+        </section>
+        <section class="win">
+          <div class="bar">Habilidades</div>
+          <div class="corpo sk">
+            <h3>Front-end</h3>
+            <div class="tags">
+              <span class="tag">JavaScript</span><span class="tag">TypeScript</span
+              ><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Tailwind</span>
+            </div>
+            <h3>Back-end</h3>
+            <div class="tags">
+              <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">PHP</span
+              ><span class="tag">Laravel</span><span class="tag">Prisma</span>
+            </div>
+            <h3>Dados</h3>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">SQL</span
+              ><span class="tag">PostgreSQL</span>
+            </div>
+            <h3>Ferramentas</h3>
+            <div class="tags">
+              <span class="tag">Git</span><span class="tag">Docker</span><span class="tag">Vercel</span
+              ><span class="tag">GameMaker</span>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="col">
+        <section class="win intro" id="sobre">
+          <div class="bar">Bem-vindo</div>
+          <div class="corpo">
+            <div class="papel">
+              <h2>Oi, eu sou o Arthur.</h2>
+              <p>
+                Faço sites, jogos e projetos de dados. Boa parte nasceu de um problema por perto: a sala de
+                aula, a escola em que estagiei, um concurso do campus.
+              </p>
+              <p>Aqui embaixo estão os projetos que escolhi para mostrar.</p>
+            </div>
+            <div class="filtro" id="projetos">
+              <button class="btn" data-f="" aria-pressed="true">Todos</button
+              ><button class="btn" data-f="web" aria-pressed="false">Web</button
+              ><button class="btn" data-f="dados" aria-pressed="false">Dados e automação</button
+              ><button class="btn" data-f="jogos" aria-pressed="false">Jogos</button>
+            </div>
+          </div>
+        </section>
+        <article class="win post" id="coleta" data-t="jogos">
+          <div class="bar">Jogo</div>
+          <div class="corpo">
+            <img src="img/coleta.webp" alt="Menu principal do jogo Coleta Maluca" />
+            <div class="papel">
+              <span class="selo">★ Vencedor da Game Jam do IFSP Caraguatatuba 2026</span>
+              <h2>Coleta Maluca</h2>
+              <p class="meta">GameMaker · 2026</p>
+              <p>
+                Jogo cooperativo de reciclagem em ritmo frenético, ambientado em Caraguatatuba. São cinco
+                fases de dois minutos, com modos solo, em dupla no mesmo teclado e em rede local. Fui auxiliar
+                de programação e arte em uma equipe de quatro pessoas.
+              </p>
+            </div>
+            <div class="pe">
+              <div class="tags"><span class="tag">GameMaker</span><span class="tag">GML</span></div>
+              <div class="a"><a class="btn" href="https://github.com/felsslef/GameJamIf2026">Código</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="win post" id="studymons" data-t="web jogos">
+          <div class="bar">Jogo</div>
+          <div class="corpo">
+            <img src="img/studymons.webp" alt="Tela de jogos do Studymons" />
+            <div class="papel">
+              <h2>Studymons</h2>
+              <p class="meta">Next.js · 2026</p>
+              <p>
+                Plataforma que transforma o conteúdo do ensino fundamental em um RPG: cada matéria tem uma
+                criatura e as avaliações viram batalhas. Feita em 30 horas no Hackathon 2026 do IFSP, em
+                parceria com a Secretaria da Educação de Caraguatatuba.
+              </p>
+            </div>
+            <div class="pe">
+              <div class="tags">
+                <span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Prisma</span
+                ><span class="tag">PostgreSQL</span>
+              </div>
+              <div class="a"><a class="btn p" href="https://studymons.vercel.app">Abrir projeto</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="win post" id="ouviu" data-t="web jogos">
+          <div class="bar">Jogo</div>
+          <div class="corpo">
+            <img src="img/ouviu.webp" alt="Tela inicial do jogo Ouviu?" />
+            <div class="papel">
+              <h2>Ouviu?</h2>
+              <p class="meta">React e TypeScript · 2026</p>
+              <p>
+                Jogo de adivinhar a música pelos primeiros segundos, a partir de meio segundo de áudio.
+                Funciona com as músicas da sua conta do Spotify ou sem login, com as paradas e playlists
+                públicas.
+              </p>
+            </div>
+            <div class="pe">
+              <div class="tags">
+                <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span
+                ><span class="tag">PWA</span>
+              </div>
+              <div class="a">
+                <a class="btn" href="https://github.com/ArthurTiso/Guess-Spotify">Código</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="win post" id="carcdsi" data-t="dados">
+          <div class="bar">Dados e automação</div>
+          <div class="corpo">
+            <img src="img/carcdsi.webp" alt="Assistente que prevê a popularidade de uma música" />
+            <div class="papel">
+              <h2>Popularidade no Spotify</h2>
+              <p class="meta">Machine learning e LLM · 2026</p>
+              <p>
+                Estima de 0 a 100 a popularidade de uma música pelo gênero e pelas características do áudio.
+                Cada previsão é explicada com SHAP, e uma LLM traduz o resultado em linguagem comum. O melhor
+                modelo erra em média 9,2 pontos.
+              </p>
+            </div>
+            <div class="pe">
+              <div class="tags">
+                <span class="tag">Python</span><span class="tag">scikit-learn</span
+                ><span class="tag">SHAP</span><span class="tag">Streamlit</span>
+              </div>
+              <div class="a">
+                <a class="btn" href="https://github.com/ArthurTiso/carcdsi-spotify-popularity">Código</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="win post" id="spino" data-t="dados web">
+          <div class="bar">Web</div>
+          <div class="corpo">
+            <img src="img/spino.webp" alt="Pontes de palito do concurso" />
+            <div class="papel">
+              <h2>Projeto Spino</h2>
+              <p class="meta">Laravel e React · 2026</p>
+              <p>
+                Sistema do Concurso de Pontes de Palito do IFSP Caraguatatuba. Reúne inscrições, avaliação dos
+                juízes e um placar público, com o gráfico de carga da ponte durante o ensaio de ruptura.
+              </p>
+            </div>
+            <div class="pe">
+              <div class="tags">
+                <span class="tag">Laravel</span><span class="tag">React</span><span class="tag">Inertia</span
+                ><span class="tag">Docker</span>
+              </div>
+              <div class="a"><a class="btn" href="https://github.com/Projeto-Spino/spino-web">Código</a></div>
+            </div>
+          </div>
+        </article>
+        <article class="win post" id="pokedex" data-t="web">
+          <div class="bar">Web</div>
+          <div class="corpo">
+            <img src="img/pokedex.webp" alt="Coleção de pokémons da Pokédex Web" />
+            <div class="papel">
+              <h2>Pokédex Web</h2>
+              <p class="meta">React e Express · 2026</p>
+              <p>
+                Aplicação full stack para cadastrar pokémons, organizá-los por região e montar times de até
+                seis. Tem login, modo claro e escuro e um modo convidado para testar sem criar conta.
+              </p>
+            </div>
+            <div class="pe">
+              <div class="tags">
+                <span class="tag">React</span><span class="tag">Express</span><span class="tag">Prisma</span
+                ><span class="tag">PostgreSQL</span>
+              </div>
+              <div class="a">
+                <a class="btn" href="https://github.com/ArthurTiso/projeto-pokedex-Web2">Código</a
+                ><a class="btn p" href="https://projeto-pokedex-web2.vercel.app">Abrir projeto</a>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="win post" id="certificados" data-t="dados">
+          <div class="bar">Dados e automação</div>
+          <div class="corpo">
+            <img src="img/certificados.webp" alt="Tela do Gerador de Certificados" />
+            <div class="papel">
+              <h2>Gerador de Certificados</h2>
+              <p class="meta">Python</p>
+              <p>
+                Criado para a escola em que estagiei: coloca os nomes de uma planilha sobre um modelo e
+                exporta tudo em PDF, sem editar certificado por certificado.
+              </p>
+            </div>
+            <div class="pe">
+              <div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span></div>
+              <div class="a">
+                <a class="btn" href="https://github.com/ArthurTiso/Gerador-de-Certificados">Código</a
+                ><a class="btn p" href="https://certificadorv1.streamlit.app/">Abrir projeto</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col dir">
+        <section class="win" id="premios">
+          <div class="bar">Prêmios</div>
+          <div class="corpo">
+            <ul class="papel pr" style="padding: 0">
+              <li><b>Primeiro lugar, Game Jam IFSP 2026</b><span>Coleta Maluca</span></li>
+              <li><b>Segundo lugar, Hackathon</b><span>ConecTur</span></li>
+              <li class="falta"><b>Segunda game jam</b><span>nome, ano e colocação a confirmar</span></li>
+            </ul>
+          </div>
+        </section>
+        <section class="win">
+          <div class="bar">Ir direto para</div>
+          <div class="corpo">
+            <ul class="papel lista">
+              <li><a href="#coleta">Coleta Maluca</a></li>
+              <li><a href="#studymons">Studymons</a></li>
+              <li><a href="#ouviu">Ouviu?</a></li>
+              <li><a href="#carcdsi">Popularidade no Spotify</a></li>
+              <li><a href="#spino">Projeto Spino</a></li>
+              <li><a href="#pokedex">Pokédex Web</a></li>
+              <li><a href="#certificados">Gerador de Certificados</a></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>Feito em Caraguatatuba, entre a serra e o mar.</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
