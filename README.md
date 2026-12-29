@@ -2,7 +2,7 @@
 
 Site pessoal em formato de blog antigo, que desce por Caraguatatuba: serra, mata, praia, mar e fundo do mar. HTML, CSS e JavaScript puros, sem etapa de build.
 
-**Em revisão:** faltam a aprovação dos textos e a versão em inglês.
+**Em revisão:** falta a versão em inglês.
 
 ## Como rodar
 
