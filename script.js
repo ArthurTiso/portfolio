@@ -45,8 +45,59 @@ const onde = () => {
 };
 addEventListener("scroll", onde, { passive: true });
 onde();
+// Idioma: o HTML está em português; en.js guarda as traduções.
+// Ordem: ?lang= no endereço, última escolha do visitante, idioma do navegador.
+let ingles = false;
+const limpo = (x) => x.replace(/\s+/g, " ").trim(),
+  alvos = [];
+const passeio = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+while (passeio.nextNode()) {
+  const n = passeio.currentNode,
+    k = limpo(n.data);
+  if (EN[k]) {
+    const pt = n.data;
+    alvos.push((v) => {
+      n.data = v ? pt.replace(/\S[\s\S]*\S|\S/, () => EN[k]) : pt;
+    });
+  }
+}
+const traduz = (x) =>
+  EN[x] ||
+  x
+    .replace(/^Ampliar: (.*)$/, (_, y) => "Enlarge: " + (EN[y] || y))
+    .replace(/^Imagens de (.*)$/, (_, y) => "Images of " + (EN[y] || y));
+t("[aria-label],[alt],[data-leg],meta[name=description]").forEach((e) =>
+  ["aria-label", "alt", "data-leg", "content"].forEach((a) => {
+    const pt = e.getAttribute(a);
+    if (!pt || e.matches(".lingua")) return;
+    const en = traduz(limpo(pt));
+    if (en !== pt) alvos.push((v) => e.setAttribute(a, v ? en : pt));
+  }),
+);
+const tituloPt = document.title,
+  botao = document.querySelector(".lingua");
+const idioma = (v) => {
+  ingles = v;
+  alvos.forEach((f) => f(v));
+  document.documentElement.lang = v ? "en" : "pt-BR";
+  document.title = v ? EN[tituloPt] : tituloPt;
+  botao.textContent = v ? "PT" : "EN";
+  botao.lang = v ? "pt-BR" : "en";
+  botao.setAttribute("aria-label", v ? "Ver em português" : "View in English");
+  dispatchEvent(new Event("idioma"));
+};
+botao.addEventListener("click", () => {
+  idioma(!ingles);
+  try {
+    localStorage.setItem("idioma", ingles ? "en" : "pt");
+  } catch {}
+});
 const h = document.querySelector(".hora"),
-  r = () => (h.textContent = new Date().toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }));
+  r = () =>
+    (h.textContent = new Date().toLocaleTimeString(ingles ? "en-US" : "pt-BR", {
+      hour: "2-digit",
+      minute: "2-digit",
+    }));
 r();
 setInterval(r, 2e4);
 
@@ -100,7 +151,16 @@ t(".gal").forEach((g) => {
     }),
   );
   mostrar();
+  addEventListener("idioma", mostrar);
 });
 zoom.addEventListener("click", (e) => {
   if (e.target === zoom) zoom.close();
 });
+
+addEventListener("idioma", r);
+let guardado = null;
+try {
+  guardado = localStorage.getItem("idioma");
+} catch {}
+const pedido = new URLSearchParams(location.search).get("lang") || guardado || navigator.language || "pt";
+if (!pedido.toLowerCase().startsWith("pt")) idioma(true);
