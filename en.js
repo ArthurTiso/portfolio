@@ -117,8 +117,9 @@ window.EN = {
   "Gerador de Certificados": "Certificate Generator",
   "Criado para a escola em que estagiei: coloca os nomes de uma planilha sobre um modelo e exporta em PDF. Substituiu a edição manual e emitiu mais de 120 certificados de uma só vez.":
     "Built for the school where I interned: it places names from a spreadsheet onto a template and exports PDFs. It replaced manual editing and issued more than 120 certificates in one go.",
-  "Configuração do certificado": "Certificate settings",
-  "Lista de nomes e pré-visualização": "Name list and preview",
+  "Lista de nomes e certificado em destaque": "Name list with the certificate preview",
+  "Ajuste de fonte e posição do texto": "Adjusting the font and text position",
+  "Certificados prontos para baixar": "Certificates ready to download",
 
   // Gestão de Preços de Voos
   "Gestão de Preços de Voos": "Flight Price Management",
@@ -135,8 +136,9 @@ window.EN = {
   "Tratamos os dados e comparamos modelos de machine learning que estimam a popularidade de 0 a 100. O melhor erra em média 9,2 pontos, e a análise mostrou que o gênero pesa bem mais do que o som. Cada previsão é explicada com SHAP, e uma LLM traduz o resultado em linguagem comum. Feito em dupla.":
     "We cleaned the data and compared machine learning models that estimate popularity from 0 to 100. The best one is off by 9.2 points on average, and the analysis showed that genre matters far more than sound. Each prediction is explained with SHAP, and an LLM puts the result into plain language. Built with a partner.",
   "Assistente que prevê a partir de uma descrição": "Assistant that predicts from a description",
-  "Popularidade real e prevista, com o peso de cada fator":
-    "Actual and predicted popularity, with the weight of each factor",
+  "Popularidade real e prevista de uma música": "Actual and predicted popularity of a song",
+  "Simulador que muda o som e refaz a previsão":
+    "Simulator that changes the sound and updates the prediction",
   "Músicas que soam parecido": "Songs that sound alike",
 
   // Prêmios e contato
