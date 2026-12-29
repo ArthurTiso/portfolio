@@ -22,12 +22,11 @@ window.EN = {
     "Pixel art avatar: a capybara wearing headphones at a laptop",
 
   // Bem-vindo
-  "Desenvolvimento full stack, SAP/ABAP e jogos": "Full stack development, SAP/ABAP and games",
   "Bem-vindo": "Welcome",
   "Oi, eu sou o Arthur.": "Hi, I'm Arthur.",
   "Sou formado em Análise e Desenvolvimento de Sistemas pelo IFSP Caraguatatuba. Durante dois anos estagiei na Prefeitura Municipal da cidade e também atuei como professor de um curso de Redes de Computadores.":
     "I have a degree in Systems Analysis and Development from IFSP, the Federal Institute of São Paulo, in Caraguatatuba, Brazil. I spent two years as an intern at the city government and also taught a computer networking course.",
-  "Desenvolvo projetos constantemente, de aplicações web e back-end a soluções com IA e até jogos. Atualmente me dedico ao desenvolvimento full stack e ao ABAP, em constante aprendizado.":
+  "Desenvolvo projetos constantemente, desde aplicações web e back-end a soluções com IA e até jogos. Atualmente me dedico ao desenvolvimento full stack e ao ABAP, em constante aprendizado.":
     "I'm always building something, from web and back-end applications to AI projects and even games. Right now I'm focused on full stack development and ABAP, and I never stop learning.",
 
   // Habilidades e experiência

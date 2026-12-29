@@ -173,7 +173,7 @@ h2,
 aside {
   position: absolute;
   z-index: 3;
-  top: 360px;
+  top: 300px;
   bottom: 330px;
   left: max(20px, calc(50% - 570px));
   width: 256px;
@@ -193,7 +193,7 @@ aside {
 }
 .topo {
   padding-top: 92px;
-  height: 360px;
+  height: 300px;
 }
 .boas h2 {
   font-size: 38px;
@@ -206,10 +206,6 @@ aside {
 h1 {
   font-size: clamp(70px, 10vw, 136px);
   line-height: 0.8;
-}
-.sub {
-  font-size: 22px;
-  margin-top: 26px;
 }
 h2 {
   font-size: 50px;
@@ -632,7 +628,7 @@ h2 {
   height: 27px;
   background-image: url(img/b-gaviota.png);
   left: 63%;
-  top: 285px;
+  top: 245px;
   animation: voa 9s ease-in-out infinite alternate;
 }
 .preguica {
@@ -697,12 +693,20 @@ h2 {
     animation: none;
   }
 }
-@media (max-height: 760px) and (min-width: 801px) {
+@media (max-height: 740px) and (min-width: 801px) {
   .retrato {
-    height: 110px;
+    height: 106px;
+    background-size:
+      156px 100px,
+      1280px auto;
   }
   .trilha a {
     height: 31px;
+  }
+}
+@media (max-height: 610px) and (min-width: 801px) {
+  .mapa {
+    display: none;
   }
 }
 @media (max-width: 800px) {
@@ -748,18 +752,14 @@ h2 {
   }
   .topo {
     padding-top: 112px;
-    height: 400px;
+    height: 340px;
   }
   h1 {
     font-size: 80px;
   }
-  .sub {
-    font-size: 18px;
-    margin-top: 18px;
-  }
   .gaviota {
     left: 14%;
-    top: 352px;
+    top: 288px;
     animation: none;
   }
   aside {
@@ -884,5 +884,20 @@ h2 {
     flex: none;
     min-height: 0;
     aspect-ratio: 16/10.5;
+  }
+}
+@media (min-width: 801px) {
+  #serra {
+    min-height: 0;
+    padding-bottom: 205px;
+  }
+  #mata {
+    min-height: 0;
+    overflow: visible;
+    z-index: 1;
+    scroll-margin-top: 180px;
+  }
+  #mata .c {
+    margin-top: -231px;
   }
 }
