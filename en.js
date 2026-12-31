@@ -112,6 +112,19 @@ window.EN = {
   "Mapa das fases em Caraguatatuba": "Level map of Caraguatatuba",
   "Escolha das cientistas": "Choosing the scientists",
 
+  // Conectur
+  "Segundo lugar no Hackathon IFSP Caraguatatuba 2025":
+    "Second place at the IFSP Caraguatatuba Hackathon 2025",
+  "Aplicativo para divulgar os eventos turísticos de Caraguatatuba, criado em parceria com a Secretaria de Turismo do município. Na pesquisa da equipe sobre a Festa do Morango, mais da metade dos entrevistados não ficou sabendo do evento.":
+    "An app that promotes tourism events in Caraguatatuba, created in partnership with the city's Department of Tourism. In the team's survey about the local Strawberry Festival, more than half of the respondents had not heard about the event.",
+  "A proposta reúne agenda, mapa e página de cada evento, com missões que rendem moedas para trocar por cupons e sorteios. A versão mais completa é o protótipo navegável no Figma; o código começou a ser escrito durante o hackathon, por uma equipe de quatro pessoas.":
+    "It brings together a calendar, a map and a page for each event, with missions that earn coins to trade for coupons and raffles. The most complete version is the clickable Figma prototype; a team of four started writing the code during the hackathon.",
+  "Abrir protótipo": "Open prototype",
+  "Ver repositório": "View repository",
+  "Boas-vindas, próximos eventos e página de um evento": "Welcome screen, upcoming events and an event page",
+  "Calendário, mapa e conquistas": "Calendar, map and achievements",
+  "Loja de recompensas e perfil": "Rewards store and profile",
+
   // Gerador de Certificados
   "Gerador de Certificados": "Certificate Generator",
   "Criado para a escola em que estagiei: coloca os nomes de uma planilha sobre um modelo e exporta em PDF. Substituiu a edição manual e emitiu mais de 120 certificados de uma só vez.":
