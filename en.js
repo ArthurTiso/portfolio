@@ -76,8 +76,10 @@ window.EN = {
     "The case study was IFSP's popsicle stick bridge contest in October 2026: the system tracks the applied load, records the peak and detects the moment the bridge breaks. The architecture was designed to adapt to other uses, such as weather stations. The work was presented at two academic conferences, CONICT and SICLN 2026.",
   "Equipe do Spino com a estrutura de ensaio e o painel no notebook":
     "The Spino team with the test rig and the dashboard on the laptop",
-  "Painel no momento da ruptura (ensaio simulado)": "Dashboard at the moment of failure (simulated test)",
-  "Painel durante o carregamento (ensaio simulado)": "Dashboard while the load increases (simulated test)",
+  "Ruptura confirmada e registrada (ensaio simulado)": "Failure confirmed and recorded (simulated test)",
+  "Ruptura detectada, à espera da confirmação (ensaio simulado)":
+    "Failure detected, waiting for confirmation (simulated test)",
+  "Ensaio em andamento (ensaio simulado)": "Test in progress (simulated test)",
 
   // Ouviu?
   "Jogo de adivinhar a música pelos primeiros segundos, a partir de meio segundo de áudio. Usa as músicas da sua conta do Spotify ou funciona sem login, com as paradas e playlists públicas.":
