@@ -1178,3 +1178,40 @@ h2 {
   padding-left: 8px;
   gap: 20px;
 }
+/* Largura maior: perfil perto da borda e seções mais largas */
+@media (min-width: 1081px) {
+  .w {
+    max-width: 1286px;
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+  .c {
+    padding-left: 308px;
+  }
+  aside {
+    left: max(28px, calc(50% - 615px));
+  }
+  .post:not(.capa) .miolo {
+    grid-template-columns: 4fr 3fr;
+  }
+  .hab {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .hab div:nth-child(n + 3) {
+    border-top: 0;
+  }
+  .hab div:nth-child(n + 4) {
+    border-top: 2px solid var(--win);
+  }
+}
+/* Tecnologias e botões sempre na base do cartão */
+@media (min-width: 801px) {
+  .post:not(.capa) .papel {
+    display: flex;
+    flex-direction: column;
+  }
+  .post:not(.capa) .tags {
+    margin-top: auto;
+    padding-top: 14px;
+  }
+}

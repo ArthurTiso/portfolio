@@ -42,13 +42,13 @@ window.EN = {
   Experiência: "Experience",
   "Professor de Fundamentos de Redes": "Networking Fundamentals Teacher",
   "OSC Fazendo o Futuro, set. a dez. de 2026": "Fazendo o Futuro (nonprofit), Sep to Dec 2026",
-  "Curso para 20 jovens iniciantes, com material didático, provas e guias no Packet Tracer feitos por mim.":
-    "A course for 20 young beginners. I created the teaching materials, the exams and the Packet Tracer guides.",
+  "Conduzi o curso de redes do projeto Digital Jovem SP para 20 jovens iniciantes, em aulas de quatro horas diárias. Produzi todo o conteúdo a partir da ementa: slides, exercícios com gabarito, provas e guias passo a passo no Packet Tracer. Também criei um ambiente no Moodle para apoiar a turma fora da aula.":
+    "I taught the networking course of the Digital Jovem SP project to 20 young beginners, in four-hour daily classes. I produced all the content from the syllabus: slides, exercises with answer keys, exams and step-by-step Packet Tracer guides. I also set up a Moodle space to support the class outside lessons.",
   "Estagiário de TI": "IT Intern",
   "Prefeitura de Caraguatatuba, nov. de 2024 a nov. de 2026":
     "Caraguatatuba City Government, Nov 2024 to Nov 2026",
-  "Suporte e aulas de informática em escola municipal. Criei o gerador de certificados e o site de votação do mascote, usado em 11 salas.":
-    "Tech support and computer classes at a public elementary school. I built the certificate generator and the mascot voting site, used by 11 classes.",
+  "Atuei no laboratório de informática de uma escola municipal com mais de 100 alunos, com suporte técnico e aulas de informática. Também criei sistemas para tarefas que eram manuais: um gerador que emitiu mais de 120 certificados de uma só vez e um site que substituiu a votação em papel do mascote da Prefeitura, com mais de 120 votos em 11 salas.":
+    "I worked in the computer lab of a public elementary school with more than 100 students, providing tech support and teaching computer classes. I also built systems for tasks that were done by hand: a generator that issued more than 120 certificates in one go, and a site that replaced paper voting for the city's mascot, with more than 120 votes from 11 classes.",
 
   // Projetos: categorias, botões e selos
   Todos: "All",
