@@ -1111,3 +1111,70 @@ h2 {
   background: #cfdadd;
   color: #1c2a30;
 }
+.selo.premio {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0 6px;
+  min-height: 40px;
+  padding: 4px 16px 4px 10px;
+  font-size: 23px;
+  line-height: 1.1;
+  border: 2px solid var(--linha);
+  box-shadow: 3px 3px 0 var(--linha);
+}
+.selo.premio img {
+  flex: none;
+  margin: -14px 0 -4px;
+  image-rendering: pixelated;
+  filter: drop-shadow(0 2px 0 #07131b66);
+  animation: trofeu 5s ease-in-out infinite;
+}
+.selo.premio::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 42%, #ffffffb0 50%, transparent 58%) 160% 0/250% 100%
+    no-repeat;
+  animation: brilho 5s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes brilho {
+  0%,
+  70% {
+    background-position: 160% 0;
+  }
+  100% {
+    background-position: -60% 0;
+  }
+}
+@keyframes trofeu {
+  0%,
+  70%,
+  100% {
+    transform: none;
+  }
+  78% {
+    transform: translateY(-4px) rotate(-6deg);
+  }
+  86% {
+    transform: translateY(-4px) rotate(6deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .selo.premio img,
+  .selo.premio::after {
+    animation: none;
+  }
+}
+@media (max-width: 800px) {
+  .selo.premio {
+    font-size: 21px;
+  }
+}
+.selo.premio {
+  background-image: linear-gradient(90deg, #14262e 68px, transparent 68px);
+  padding-left: 8px;
+  gap: 20px;
+}
